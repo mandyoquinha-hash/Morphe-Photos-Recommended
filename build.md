@@ -1,6 +1,5 @@
-YouTube: v21.39.525
-YT Music: v9.40.51
+Google Photos
   
-Patches: MorpheApp/AnddeaPatches-v1.55.0.mpp
+Patches: MorpheApp/MGP Patches-v1.19.0-dev.9.mpp
 
-[Changelog](https://github.com/anddea/revanced-patches/releases/tag/v1.55.0)
+[Changelog](https://github.com/Akash-Sriram/morphe-google-photos/releases/tag/v1.19.0-dev.9)
