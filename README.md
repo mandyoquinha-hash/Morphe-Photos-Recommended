@@ -3,7 +3,7 @@
 
 Morphe Photos Builds
 
-Get the [latest Morphe Photos release](https://github.com/mandyoquinha-hash/Morphe-Photos-Recommended/releases/20260802)
+Get the [latest Morphe Photos release](https://github.com/mandyoquinha-hash/Morphe-Photos-Recommended/releases/20260812)
 
 ## If you are having trouble with the classic mount method of the modules
 such as,
