@@ -1,6 +1,6 @@
 {
-  "version": "v8.0.0.1011730683 (patches 1.20.0-dev.1-gnc.mpp)",
-  "versionCode": 20260802,
-  "zipUrl": "https://github.com/mandyoquinha-hash/Morphe-Photos-Recommended/releases/download/20260802/Photos_Arm32.zip",
+  "version": "v8.0.0.1011730683 (patches 1.20.0-dev.2-gnc.mpp)",
+  "versionCode": 20260812,
+  "zipUrl": "https://github.com/mandyoquinha-hash/Morphe-Photos-Recommended/releases/download/20260812/Photos_Arm32.zip",
   "changelog": "https://raw.githubusercontent.com/mandyoquinha-hash/Morphe-Photos-Recommended/refs/heads/main/build.md"
 }
