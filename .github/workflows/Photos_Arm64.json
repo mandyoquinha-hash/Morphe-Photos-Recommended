@@ -1,6 +1,6 @@
 {
-  "version": "v8.3.0.1032258758 (patches 1.2.2.mpp)",
-  "versionCode": 20260880,
-  "zipUrl": "https://github.com/mandyoquinha-hash/Morphe-Photos-Recommended/releases/download/20260880/Photos_Arm64.zip",
+  "version": "v8.3.0.1032258758 (patches 1.7.0-dev.1.mpp)",
+  "versionCode": 20260890,
+  "zipUrl": "https://github.com/mandyoquinha-hash/Morphe-Photos-Recommended/releases/download/20260890/Photos_Arm64.zip",
   "changelog": "https://raw.githubusercontent.com/mandyoquinha-hash/Morphe-Photos-Recommended/refs/heads/main/build.md"
 }
